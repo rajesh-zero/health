@@ -1,0 +1,12 @@
+node_modules/
+client/node_modules/
+client/dist/
+.env*
+!.env.example
+env.hostinger
+*.env
+*.hostinger
+*.zip
+*.log
+.DS_Store
+*/.DS_Store

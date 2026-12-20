@@ -1,0 +1,27 @@
+{
+  "name": "Healthy — Habit & Progress Planner",
+  "short_name": "Healthy",
+  "description": "Log daily habits and metrics effortlessly with automatic progress charts and API support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1310",
+  "theme_color": "#0e8f64",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
